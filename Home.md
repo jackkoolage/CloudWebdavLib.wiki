@@ -1,0 +1,28 @@
+## CloudWebdavLib
+
+# Supported Cloud Storage Providers
+> * 4Shared.com
+> * AllSync.com
+> * Box.com
+> * CloudMe.com
+> * DriveOnWeb.de
+> * Files.fm
+> * HiDrive.com
+> * Koofr.net
+> * MagentaCLOUD.de
+> * MyDrive.ch
+> * oCloud.de
+> * OpenDrive.com
+> * OwnDrive.com
+> * pCloud.com
+> * PicturePush.com
+> * PowerFolder.com
+> * SmartFile.com
+> * StorageMadeEasy.com
+> * SwissDisk.com
+> * TeraCloud.jp
+> * Woelkli.com
+> * Zaclys.com
+> * LetsUpload.co
+> * MailBox.org
+
