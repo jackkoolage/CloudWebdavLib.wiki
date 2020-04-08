@@ -1,6 +1,6 @@
-## CloudWebdavLib
+# CloudWebdavLib
 
-# Supported Cloud Storage Providers
+## Supported Cloud Storage Providers
 > * 4Shared.com
 > * AllSync.com
 > * Box.com
