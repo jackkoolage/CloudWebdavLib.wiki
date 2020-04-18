@@ -60,7 +60,7 @@ Dim client As CloudWebdavLib.IClient = New CloudWebdavLib.WClient(CloudWebdavLib
 Dim conn As New CloudWebdavLib.ConnectionSettings With {.CloseConnection = True, .TimeOut = TimeSpan.FromMinutes(30), .Proxy = New CloudWebdavLib.ProxyConfig With {.SetProxy = True, .ProxyIP = "127.0.0.1", .ProxyPort = 8888, .ProxyUsername = "user", .ProxyPassword = "pass"}}
 Dim client2 As CloudWebdavLib.IClient = New CloudWebdavLib.WClient(CloudWebdavLib.CloudDav.ProvidersNameEnum.pCloud, "user", "pass", root, conn)
 
-''get storage usage if avalible
+''get storage usage if available
 Await client.Quota
 
 ''list files/folders in root node
