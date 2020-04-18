@@ -1,5 +1,28 @@
 # CloudWebdavLib
 
+# Features:
+* Assemblies for .NET 4.5.2
+* Just one external reference (Newtonsoft.Json)
+* Easy installation using NuGet
+* Upload/Download tracking support
+* Proxy Support
+* Upload/Download cancellation support
+
+# List of functions:
+> * Quota
+> * Copy
+> * Move
+> * Delete
+> * List
+> * Rename
+> * CreateNewFolder
+> * Exists
+> * Upload
+> * DownloadFile
+> * DownloadFileAsStream
+> * DownloadFileAsString
+
+
 ## Supported Cloud Storage Providers
 > * 4Shared.com
 > * AllSync.com
